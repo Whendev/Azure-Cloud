@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyform | Simple keyboards</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light; --bg:#f7f7f5; --ink:#1d1f21; --muted:#66696d; --line:#dcdcd8; --key:#fff; --edge:#c9c9c4; --accent:#2f5bea; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg:#17181a; --ink:#ececea; --muted:#a0a3a7; --line:#303236; --key:#26282b; --edge:#0c0d0e; --accent:#8aa6ff; }
+}
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Instrument Sans", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+header { display: flex; justify-content: space-between; padding-top: 28px; padding-bottom: 28px; }
+header a { text-decoration: none; }
+.brand { font-weight: 600; font-size: 1.15rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.1; margin: 56px 0 16px; }
+.lead { color: var(--muted); font-size: 1.15rem; max-width: 34em; }
+.board { container-type: inline-size; margin: 56px 0 96px; padding: 1.8%; background: linear-gradient(#3a3d42, #25272b); border-radius: 14px; box-shadow: 0 6px 0 #17181a, 0 24px 32px -12px rgba(0,0,0,.35); }
+.row { display: flex; }
+.row span { flex: var(--w) 1 0; min-width: 0; height: 6.4cqw; padding: .25cqw .3cqw .8cqw; background: #cfcfca; border-radius: .8cqw; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); border: .25cqw solid transparent; background-clip: padding-box; }
+.row b { display: flex; align-items: center; justify-content: center; height: 100%; border-radius: .6cqw; background: linear-gradient(#fff, #eeeeea); color: #2a2c2f; font-weight: 500; font-size: 1.45cqw; overflow: hidden; }
+.row .m { background-color: #8d9096; } .row .m b { background: linear-gradient(#c4c6ca, #b4b7bc); }
+.row .a { background-color: #1d3da8; } .row .a b { background: linear-gradient(#3f6af0, #2f5bea); color: #fff; }
+h2 { font-size: 1.5rem; font-weight: 500; margin-bottom: 16px; }
+.item { display: grid; grid-template-columns: 1fr auto auto; gap: 24px; align-items: center; padding: 24px 0; border-top: 1px solid var(--line); }
+.item h3 { font-size: 1.1rem; font-weight: 600; }
+.item p { color: var(--muted); }
+.buy { display: inline-block; padding: 10px 22px; border-radius: 8px; background: #2f5bea; color: #fff; font-weight: 600; text-decoration: none; }
+.buy:hover { background: #2448c4; }
+footer { color: var(--muted); border-top: 1px solid var(--line); margin-top: 72px; padding: 28px 0 48px; }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 1fr auto; gap: 8px 16px; }
+  .item div { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#">Keyform</a>
+  <a href="#shop">Shop keyboards</a>
+</header>
+<main class="wrap">
+  <h1>Keyboards without the noise.</h1>
+  <p class="lead">Three mechanical keyboards, made for long days of typing. Pick the size that fits your desk.</p>
+
+  <div class="board" aria-hidden="true">
+    <div class="row"><span class="a" style="--w:1.0"><b>Esc</b></span><span class="" style="--w:1"><b>1</b></span><span class="" style="--w:1"><b>2</b></span><span class="" style="--w:1"><b>3</b></span><span class="" style="--w:1"><b>4</b></span><span class="" style="--w:1"><b>5</b></span><span class="" style="--w:1"><b>6</b></span><span class="" style="--w:1"><b>7</b></span><span class="" style="--w:1"><b>8</b></span><span class="" style="--w:1"><b>9</b></span><span class="" style="--w:1"><b>0</b></span><span class="" style="--w:1"><b>-</b></span><span class="" style="--w:1"><b>=</b></span><span class="m" style="--w:2.0"><b>Backspace</b></span></div>
+    <div class="row"><span class="m" style="--w:1.5"><b>Tab</b></span><span class="" style="--w:1"><b>Q</b></span><span class="" style="--w:1"><b>W</b></span><span class="" style="--w:1"><b>E</b></span><span class="" style="--w:1"><b>R</b></span><span class="" style="--w:1"><b>T</b></span><span class="" style="--w:1"><b>Y</b></span><span class="" style="--w:1"><b>U</b></span><span class="" style="--w:1"><b>I</b></span><span class="" style="--w:1"><b>O</b></span><span class="" style="--w:1"><b>P</b></span><span class="" style="--w:1"><b>[</b></span><span class="" style="--w:1"><b>]</b></span><span class="m" style="--w:1.5"><b>\</b></span></div>
+    <div class="row"><span class="m" style="--w:1.75"><b>Caps</b></span><span class="" style="--w:1"><b>A</b></span><span class="" style="--w:1"><b>S</b></span><span class="" style="--w:1"><b>D</b></span><span class="" style="--w:1"><b>F</b></span><span class="" style="--w:1"><b>G</b></span><span class="" style="--w:1"><b>H</b></span><span class="" style="--w:1"><b>J</b></span><span class="" style="--w:1"><b>K</b></span><span class="" style="--w:1"><b>L</b></span><span class="" style="--w:1"><b>;</b></span><span class="" style="--w:1"><b>'</b></span><span class="a" style="--w:2.25"><b>Enter</b></span></div>
+    <div class="row"><span class="m" style="--w:2.25"><b>Shift</b></span><span class="" style="--w:1"><b>Z</b></span><span class="" style="--w:1"><b>X</b></span><span class="" style="--w:1"><b>C</b></span><span class="" style="--w:1"><b>V</b></span><span class="" style="--w:1"><b>B</b></span><span class="" style="--w:1"><b>N</b></span><span class="" style="--w:1"><b>M</b></span><span class="" style="--w:1"><b>,</b></span><span class="" style="--w:1"><b>.</b></span><span class="" style="--w:1"><b>/</b></span><span class="m" style="--w:2.75"><b>Shift</b></span></div>
+    <div class="row"><span class="m" style="--w:1.25"><b>Ctrl</b></span><span class="m" style="--w:1.25"><b>Win</b></span><span class="m" style="--w:1.25"><b>Alt</b></span><span class="" style="--w:6.25"><b></b></span><span class="m" style="--w:1.25"><b>Alt</b></span><span class="m" style="--w:1.25"><b>Fn</b></span><span class="m" style="--w:1.25"><b>Menu</b></span><span class="m" style="--w:1.25"><b>Ctrl</b></span></div>
+  </div>
+
+  <section id="shop">
+    <h2>Shop keyboards</h2>
+    <article class="item">
+      <div><h3>Keyform 60</h3><p>Compact 60% layout, wired USB-C.</p></div>
+      <strong>$79</strong>
+      <a class="buy" href="mailto:orders@example.com?subject=Order%3A%20Keyform%2060">Buy now</a>
+    </article>
+    <article class="item">
+      <div><h3>Keyform 75</h3><p>Arrow and function keys, wireless and USB-C.</p></div>
+      <strong>$119</strong>
+      <a class="buy" href="mailto:orders@example.com?subject=Order%3A%20Keyform%2075">Buy now</a>
+    </article>
+    <article class="item">
+      <div><h3>Keyform Full</h3><p>Full size with number pad, quiet switches.</p></div>
+      <strong>$139</strong>
+      <a class="buy" href="mailto:orders@example.com?subject=Order%3A%20Keyform%20Full">Buy now</a>
+    </article>
+  </section>
+</main>
+<footer class="wrap">Questions? Email <a href="mailto:orders@example.com">orders@example.com</a></footer>
+</body>
+</html>
