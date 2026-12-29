@@ -1,6 +1,6 @@
 # Lab 01: Hosting Your First Static Website in Azure
 
-[Build Walkthrough](https://www.loom.com/share/b369038890924c4cbc6780b8cf9f9a42)
+[Watch me build this in Azure](https://www.loom.com/share/b369038890924c4cbc6780b8cf9f9a42)
 
 ## Table of Contents
 
