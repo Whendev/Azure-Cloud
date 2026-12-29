@@ -1,5 +1,25 @@
 # Lab 01: Hosting Your First Static Website in Azure
 
+## Table of Contents
+
+- [1. Objective](#1-objective)
+- [2. Architecture](#2-architecture)
+  - [How it works](#how-it-works)
+  - [Request flow](#request-flow)
+- [3. Skills Demonstrated](#3-skills-demonstrated)
+- [4. Prerequisites](#4-prerequisites)
+- [5. Naming Convention](#5-naming-convention)
+- [6. Step-by-Step Deployment](#6-step-by-step-deployment)
+  - [Phase 1: Create the Resource Group](#phase-1-create-the-resource-group)
+  - [Phase 2: Create the Storage Account](#phase-2-create-the-storage-account)
+  - [Phase 3: Enable Static Website Hosting](#phase-3-enable-static-website-hosting)
+  - [Phase 4: Create the Website Files](#phase-4-create-the-website-files)
+  - [Phase 5: Upload the Content](#phase-5-upload-the-content)
+- [7. Validation](#7-validation)
+- [8. Security Considerations](#8-security-considerations)
+- [9. Troubleshooting](#9-troubleshooting)
+- [10. Clean Up](#10-clean-up)
+  
 ## 1. Objective
 
 Deploy a public-facing website using Azure Blob Storage static website hosting for your small business selling custom keyboards.
