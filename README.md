@@ -2,7 +2,7 @@
 
 ## 1. Objective
 
-Deploy a public-facing website using Azure Blob Storage static website hosting for a small business you are setting up to sell custom keyboards.
+Deploy a public-facing website using Azure Blob Storage static website hosting for your small business selling custom keyboards.
 
 This lab introduces:
 
